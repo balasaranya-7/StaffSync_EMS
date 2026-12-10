@@ -21,7 +21,7 @@ async function renderReportCharts() {
                 datasets: [{
                     label: 'Employees',
                     data: reportData.departments.map(d => d.count),
-                    backgroundColor: '#1E3A8A',
+                    backgroundColor: '#8D3A3C',
                     borderRadius: 4
                 }]
             },
@@ -42,7 +42,7 @@ async function renderReportCharts() {
                         reportData.taskCompletion.inProgress,
                         reportData.taskCompletion.notStarted
                     ],
-                    backgroundColor: ['#16A34A', '#F59E0B', '#6B7280']
+                    backgroundColor: ['#7B694E', '#8D3A3C', '#C6B39A']
                 }]
             },
             options: { responsive: true, maintainAspectRatio: false }
@@ -63,7 +63,7 @@ async function renderReportCharts() {
                         reportData.attendanceStats.late,
                         reportData.attendanceStats.halfDay
                     ],
-                    backgroundColor: ['#16A34A', '#DC2626', '#F59E0B', '#0284C7']
+                    backgroundColor: ['#7B694E', '#280B0F', '#8D3A3C', '#C6B39A']
                 }]
             },
             options: { responsive: true, maintainAspectRatio: false }
@@ -84,7 +84,7 @@ async function renderReportCharts() {
                         reportData.leaveStats.pending,
                         reportData.leaveStats.rejected
                     ],
-                    backgroundColor: ['#16A34A', '#F59E0B', '#DC2626'],
+                    backgroundColor: ['#7B694E', '#C6B39A', '#8D3A3C'],
                     borderRadius: 4
                 }]
             },

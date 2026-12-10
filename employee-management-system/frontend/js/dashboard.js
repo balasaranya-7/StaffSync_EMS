@@ -39,7 +39,7 @@ async function initDashboardCharts() {
                 datasets: [{
                     label: 'Employees',
                     data: data,
-                    backgroundColor: '#2563EB',
+                    backgroundColor: '#8D3A3C',
                     borderRadius: 4
                 }]
             },
@@ -50,7 +50,7 @@ async function initDashboardCharts() {
                     legend: { display: false }
                 },
                 scales: {
-                    y: { beginAtZero: true, grid: { color: '#E5E7EB' } },
+                    y: { beginAtZero: true, grid: { color: '#C6B39A' } },
                     x: { grid: { display: false } }
                 }
             }
@@ -71,7 +71,7 @@ async function initDashboardCharts() {
                         reports.attendanceStats.late,
                         reports.attendanceStats.halfDay
                     ],
-                    backgroundColor: ['#16A34A', '#DC2626', '#F59E0B', '#0284C7']
+                    backgroundColor: ['#7B694E', '#280B0F', '#8D3A3C', '#C6B39A']
                 }]
             },
             options: {

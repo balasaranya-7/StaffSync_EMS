@@ -1,60 +1,51 @@
 /* ==========================================================================
    Corporate Employee Management System - Unified Design System & Stylesheet
    Color Palette:
-   - Primary: #1E3A8A (Navy)
-   - Secondary Blue: #2563EB (Royal Blue)
-   - Background: #F5F7FA (Light Neutral)
-   - Card Background: #FFFFFF
-   - Text Main: #1F2937 (Charcoal)
-   - Text Muted: #6B7280 (Gray)
-   - Border: #E5E7EB (Light Border)
-   - Success: #16A34A (Green)
-   - Warning: #F59E0B (Amber)
-   - Danger: #DC2626 (Red)
+   - Palette: #C6B39A, #7B694E, #8D3A3C, #3B1319, #280B0F
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 :root {
-    --bg-body: #F5F7FA;
-    --bg-card: #FFFFFF;
-    --bg-sidebar: #1E3A8A;
-    --bg-sidebar-hover: #1E40AF;
-    --bg-sidebar-active: #2563EB;
+    --bg-body: #E9E0D5;
+    --bg-card: #F3ECE3;
+    --bg-sidebar: #280B0F;
+    --bg-sidebar-hover: #3B1319;
+    --bg-sidebar-active: #8D3A3C;
     
-    --primary: #1E3A8A;
-    --primary-light: #2563EB;
-    --primary-subtle: #EFF6FF;
+    --primary: #3B1319;
+    --primary-light: #8D3A3C;
+    --primary-subtle: #E9E0D5;
     
-    --text-main: #1F2937;
-    --text-muted: #6B7280;
-    --text-light: #9CA3AF;
-    --text-white: #FFFFFF;
+    --text-main: #280B0F;
+    --text-muted: #7B694E;
+    --text-light: #C6B39A;
+    --text-white: #F3ECE3;
     
-    --border-color: #E5E7EB;
-    --border-color-dark: #D1D5DB;
+    --border-color: #C6B39A;
+    --border-color-dark: #7B694E;
     
-    --success: #16A34A;
-    --success-bg: #DCFCE7;
-    --success-text: #15803D;
+    --success: #7B694E;
+    --success-bg: #E8E0D4;
+    --success-text: #3B1319;
     
-    --warning: #F59E0B;
-    --warning-bg: #FEF3C7;
-    --warning-text: #B45309;
+    --warning: #C6B39A;
+    --warning-bg: #F0E8DE;
+    --warning-text: #3B1319;
     
-    --danger: #DC2626;
-    --danger-bg: #FEE2E2;
-    --danger-text: #B91C1C;
+    --danger: #8D3A3C;
+    --danger-bg: #EEDFDB;
+    --danger-text: #3B1319;
     
-    --info: #0284C7;
-    --info-bg: #E0F2FE;
-    --info-text: #0369A1;
+    --info: #7B694E;
+    --info-bg: #E8E0D4;
+    --info-text: #3B1319;
 
     --sidebar-width: 250px;
     --navbar-height: 64px;
-    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
-    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+    --shadow-sm: 0 1px 2px 0 rgba(40, 11, 15, 0.08);
+    --shadow-md: 0 4px 6px -1px rgba(40, 11, 15, 0.08), 0 2px 4px -1px rgba(40, 11, 15, 0.05);
+    --shadow-lg: 0 10px 15px -3px rgba(40, 11, 15, 0.12), 0 4px 6px -2px rgba(40, 11, 15, 0.07);
     
     --radius-sm: 4px;
     --radius-md: 6px;
@@ -116,14 +107,14 @@ a:hover {
     display: flex;
     align-items: center;
     padding: 0 1.5rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(198, 179, 154, 0.2);
 }
 
 .sidebar-brand {
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    color: #FFFFFF;
+    color: var(--text-white);
     font-weight: 700;
     font-size: 1.125rem;
     letter-spacing: -0.02em;
@@ -138,7 +129,7 @@ a:hover {
     align-items: center;
     justify-content: center;
     font-weight: 800;
-    color: #FFFFFF;
+    color: var(--text-white);
     font-size: 1rem;
 }
 
@@ -154,7 +145,7 @@ a:hover {
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    color: #93C5FD;
+    color: #C6B39A;
 }
 
 .nav-list {
@@ -170,7 +161,7 @@ a:hover {
     align-items: center;
     gap: 0.875rem;
     padding: 0.75rem 1.5rem;
-    color: #E0E7FF;
+    color: #F3ECE3;
     font-size: 0.9375rem;
     font-weight: 500;
     transition: background-color var(--transition-fast), color var(--transition-fast);
@@ -178,15 +169,15 @@ a:hover {
 
 .nav-link:hover {
     background-color: var(--bg-sidebar-hover);
-    color: #FFFFFF;
+    color: var(--text-white);
     text-decoration: none;
 }
 
 .nav-link.active {
     background-color: var(--bg-sidebar-active);
-    color: #FFFFFF;
+    color: var(--text-white);
     font-weight: 600;
-    border-left: 4px solid #93C5FD;
+    border-left: 4px solid #C6B39A;
     padding-left: calc(1.5rem - 4px);
 }
 
@@ -199,9 +190,9 @@ a:hover {
 
 .sidebar-footer {
     padding: 1rem 1.5rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid rgba(198, 179, 154, 0.2);
     font-size: 0.8125rem;
-    color: #93C5FD;
+    color: #C6B39A;
 }
 
 /* Main Content Wrapper */
@@ -268,7 +259,7 @@ a:hover {
 .navbar-search input:focus {
     outline: none;
     border-color: var(--primary-light);
-    background-color: #FFFFFF;
+    background-color: var(--bg-card);
 }
 
 .navbar-search svg {
@@ -334,7 +325,7 @@ a:hover {
     height: 36px;
     border-radius: var(--radius-full);
     background-color: var(--primary);
-    color: #FFFFFF;
+    color: var(--text-white);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -524,7 +515,7 @@ a:hover {
 }
 
 .data-table th {
-    background-color: #F9FAFB;
+    background-color: #F3ECE3;
     color: var(--text-muted);
     font-weight: 600;
     font-size: 0.75rem;
@@ -547,7 +538,7 @@ a:hover {
 }
 
 .data-table tbody tr:hover {
-    background-color: #F9FAFB;
+    background-color: #F3ECE3;
 }
 
 .data-table tbody tr:last-child td {
@@ -565,7 +556,7 @@ a:hover {
     width: 36px;
     height: 36px;
     border-radius: var(--radius-full);
-    background-color: #E2E8F0;
+    background-color: #E8E0D4;
     color: var(--primary);
     font-weight: 600;
     font-size: 0.8125rem;
@@ -617,8 +608,8 @@ a:hover {
 .badge-info { background-color: var(--info-bg); color: var(--info-text); }
 .badge-info .badge-dot { background-color: var(--info); }
 
-.badge-secondary { background-color: #F3F4F6; color: #4B5563; }
-.badge-secondary .badge-dot { background-color: #9CA3AF; }
+.badge-secondary { background-color: #E8E0D4; color: #7B694E; }
+.badge-secondary .badge-dot { background-color: #C6B39A; }
 
 /* Buttons */
 .btn {
@@ -643,40 +634,40 @@ a:hover {
 
 .btn-primary {
     background-color: var(--primary);
-    color: #FFFFFF;
+    color: var(--text-white);
 }
 
 .btn-primary:hover:not(:disabled) {
-    background-color: #1D4ED8;
+    background-color: #7B694E;
 }
 
 .btn-secondary {
-    background-color: #FFFFFF;
+    background-color: var(--bg-card);
     border-color: var(--border-color-dark);
     color: var(--text-main);
 }
 
 .btn-secondary:hover:not(:disabled) {
-    background-color: #F9FAFB;
-    border-color: #9CA3AF;
+    background-color: #E9E0D5;
+    border-color: #C6B39A;
 }
 
 .btn-danger {
     background-color: var(--danger);
-    color: #FFFFFF;
+    color: var(--text-white);
 }
 
 .btn-danger:hover:not(:disabled) {
-    background-color: #B91C1C;
+    background-color: #3B1319;
 }
 
 .btn-success {
     background-color: var(--success);
-    color: #FFFFFF;
+    color: var(--text-white);
 }
 
 .btn-success:hover:not(:disabled) {
-    background-color: #15803D;
+    background-color: #7B694E;
 }
 
 .btn-sm {
@@ -713,7 +704,7 @@ a:hover {
     font-size: 0.875rem;
     font-family: inherit;
     color: var(--text-main);
-    background-color: #FFFFFF;
+    background-color: var(--bg-card);
     border: 1px solid var(--border-color-dark);
     border-radius: var(--radius-md);
     transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
@@ -722,7 +713,7 @@ a:hover {
 .form-control:focus, .form-select:focus {
     outline: none;
     border-color: var(--primary-light);
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    box-shadow: 0 0 0 3px rgba(141, 58, 60, 0.18);
 }
 
 .form-row {
@@ -735,7 +726,7 @@ a:hover {
 .progress-bar-bg {
     width: 100%;
     height: 8px;
-    background-color: #E5E7EB;
+    background-color: #E8E0D4;
     border-radius: var(--radius-full);
     overflow: hidden;
 }
@@ -758,7 +749,7 @@ a:hover {
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: rgba(17, 24, 39, 0.5);
+    background-color: rgba(40, 11, 15, 0.58);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -833,7 +824,7 @@ a:hover {
     align-items: center;
     justify-content: flex-end;
     gap: 0.75rem;
-    background-color: #F9FAFB;
+    background-color: #F3ECE3;
     border-bottom-left-radius: var(--radius-lg);
     border-bottom-right-radius: var(--radius-lg);
 }
@@ -869,7 +860,7 @@ a:hover {
     font-size: 0.8125rem;
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
-    background-color: #FFFFFF;
+    background-color: var(--bg-card);
     color: var(--text-main);
     cursor: pointer;
     transition: all var(--transition-fast);
@@ -882,7 +873,7 @@ a:hover {
 
 .page-btn.active {
     background-color: var(--primary);
-    color: #FFFFFF;
+    color: var(--text-white);
     border-color: var(--primary);
     font-weight: 600;
 }
@@ -905,7 +896,7 @@ a:hover {
 
 .toast {
     background-color: var(--text-main);
-    color: #FFFFFF;
+    color: var(--text-white);
     padding: 0.875rem 1.25rem;
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-lg);
@@ -919,7 +910,7 @@ a:hover {
 
 .toast.success { background-color: var(--success); }
 .toast.danger { background-color: var(--danger); }
-.toast.warning { background-color: var(--warning); color: #000000; }
+.toast.warning { background-color: var(--warning); color: #3B1319; }
 
 @keyframes toastIn {
     from { opacity: 0; transform: translateY(10px); }
